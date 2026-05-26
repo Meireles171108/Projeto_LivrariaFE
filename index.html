@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Livraria</title>
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+
+    <div class="titulo">
+        <h1>Biblioteca Another World</h1>
+    </div>
+
+    <!-- TABELA + HEADER -->
+    <div class="tabela">
+
+        <div class="topo-tabela">
+            <h1>Estante de Livros</h1>
+            <button onclick="abrirModalAdicionar()">Adicionar</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Titulo</th>
+                    <th>Autor</th>
+                    <th>Publicação</th>
+                    <th>Disponibilidade</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+
+            <tbody id="tabelaLivros"></tbody>
+        </table>
+
+    </div>
+
+    <!-- MODAL ADICIONAR -->
+    <div class="modal" id="modalAdicionar">
+        <div class="modal-content">
+
+            <h2>Adicionar Livro</h2>
+
+            <label>Titulo</label>
+            <input id="tituloAdd">
+
+            <label>Autor</label>
+            <input id="autorAdd">
+
+            <label>Publicação</label>
+            <input id="anoAdd">
+
+            <label>Disponivel</label>
+            <input id="disponivelAdd">
+
+            <div class="modal-buttons">
+                <button onclick="fecharModal('modalAdicionar')">Cancelar</button>
+                <button onclick="adicionarLivro()">Salvar</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MODAL EDITAR -->
+    <div class="modal" id="modalEditar">
+        <div class="modal-content">
+
+            <h2>Editar Livro</h2>
+
+            <input id="idEdit" type="hidden">
+
+            <label>Titulo</label>
+            <input id="tituloEdit">
+
+            <label>Autor</label>
+            <input id="autorEdit">
+
+            <label>Publicação</label>
+            <input id="anoEdit">
+
+            <label>Disponibilidade</label>
+            <input id="dispEdit">
+
+            <div class="modal-buttons">
+                <button onclick="fecharModal('modalEditar')">Cancelar</button>
+                <button onclick="editarLivro()">Atualizar</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>@Biblioteca Another World</footer>
+
+    <script src="./javascript/script.js"></script>
+</body>
+
+</html>
